@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Styles */
+@layer base {
+  body {
+    @apply font-sans text-gray-900;
+  }
+}
+
+/* Common Components */
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-blue-500 text-white rounded-lg font-medium hover:bg-blue-600 transition-colors disabled:bg-gray-400;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-gray-200 text-gray-900 rounded-lg font-medium hover:bg-gray-300 transition-colors;
+  }
+
+  .btn-small {
+    @apply px-4 py-2 bg-blue-500 text-white rounded-md text-sm font-medium hover:bg-blue-600 transition-colors;
+  }
+
+  .input-base {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200;
+  }
+
+  .divider {
+    @apply my-6 flex items-center;
+  }
+
+  .divider::before,
+  .divider::after {
+    @apply flex-1 border-t border-gray-300;
+    content: '';
+  }
+
+  .divider span {
+    @apply px-4 text-gray-500 text-sm;
+  }
+}
+
